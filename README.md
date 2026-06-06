@@ -1,6 +1,6 @@
 # ROS Noetic - Robot Kontrol Ödevleri (Obstacle Avoidance & PID Controller)
 
-Bu depo, Gazebo simülasyon ortamında TurtleBot3 Burger robotunun iki farklı algoritma kullanılarak gerçekleştirilen engelden kaçma ve mesafe kontrolü ödevlerini içermektedir.
+Bu depo, Gazebo simülasyon ortamında TurtleBot3 Burger robotunun iki farklı algoritma kullanılarak gerçekleştirilen engelden kaçma ve mesafe kontrolü ödevlerini içmektedir.
 
 ## Proje İçeriği ve Ödev Tanımları
 
@@ -19,11 +19,16 @@ Bu senaryoda, robotun doğrusal hızı statik kurallar yerine dinamik bir **PID 
 
 ## Kurulum ve Çalıştırma Adımları
 
-Bu paketi kendi workspace'inize dahil etmek için:
+Bu paketi kendi workspace'inize dahil etmek için aşağıdaki adımları izleyin:
 
 ```bash
+# Workspace'inizin src klasörüne gidin
 cd ~/catkin_ws/src/
-git clone <sizin_github_linkiniz_buraya_gelecek>
+
+# Depoyu klonlayın
+git clone [https://github.com/AhmetkKara/robot_kontrol_odevi.git](https://github.com/AhmetkKara/robot_kontrol_odevi.git)
+
+# Workspace'i derleyin
 cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
